@@ -1,0 +1,1 @@
+mkdir -p THM-Jr-Pentester/{Section-1_Intro-to-Cyber,Section-2_Intro-to-Pentesting,Section-3_Web-Hacking,Section-4_Burp-Suite,Section-5_Network-Security,Section-6_Vuln-Research,Section-7_Metasploit,Section-8_Privilege-Escalation}
